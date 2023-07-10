@@ -1,4 +1,4 @@
-## Hasn't this already been done?
+## Hasn't this been done before?
 Yes. DX7 emulation has been achieved to very good levels of quality by several different closed and open projects and some of those projects have involved running the emulation on the RaspberryPi Pico and other similar MCUs. Most notably the [dexed](https://www.kvraudio.com/product/dexed-by-digital-suburban) project.
 
 ## Would you like some help with this project?
