@@ -2,12 +2,12 @@ Welcome to the picoX7 wiki!
 
 # Project history
 
-* Wowed by enthusiastic reviews of recently released Yamaha DX7, but as a teenager had no way to play with one. Could only dream.
+* 1983: Wowed by enthusiastic reviews of the recently released Yamaha DX7. But as a kid could only dream of playing with one.
 
-* 1988: Discovered John Chowning's paper on FM synthesis in the University library and coded a two operator FM synth voice for the Acorn Archimedes in ARM assembler. Generated some very nice brass sounds! but ultimately, although at the time having a 32-bit CPU capable of 4 MIPS was amazing, this was not enough computing resource to take the project further.
+* 1988: Discovered John Chowning's paper on FM synthesis in the University library and coded a two operator FM synth for the Acorn Archimedes in ARM assembler. Generated some very nice brass sounds! At the time having a 32-bit CPU, clocked at 8 MHz with 15ish GPRs was truly amazing, but there still did not seem enough computing resource to take the project further. In hindsight could have tried harder.
 
-* 1995: Attempted to write a simulation of the DX7 in C. All the source has been lost, but remember that only a few of the standard Yamaha DX7 presets sounded anything like a real DX7. Included an ugly GUI full of sliders allowing control of all parameters.
+* 1995: Attempted to write a simulation of the DX7 in C for Linux. All the source has been lost, but remember that only a few of the standard Yamaha DX7 presets sounded anything like a their name, most were unrecognisable. Included an ugly GUI full of sliders allowing control of all parameters. Lack of concrete data on the Yamaha algorithms had lead to too many incorrect guesses around key details of the OPS chip.
 
-* 2020: Started a new software synth, the JD-1, with a range of different instrument models including DX7. Project got bogged down progressing two many different sound engines at the same time. Some good research on DX7 firmware details but a working DX7 emulation was never achieved.
+* 2020: Started a new software synth for MacOS and Linux, the JD-1. Had planned a range of different instrument models including a DX7. Project got bogged down progressing too many different sound engines at the same time. But did complete some good research on DX7 firmware details but the DX7 emulation never generated any sound.
 
-* 2023: Stumbled across Ken Sheriff's blog on the DX7 => **picoX7**
+* 2022: Stumbled across Ken Sheriff's blog on the DX7. This new source of accurate information inspired a new attempt combined with a desire to switch my module of choice for MCU projects to the RaspberryPi Pio and has lead to the current attempt the **picoX7**
