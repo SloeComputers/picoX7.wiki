@@ -6,7 +6,7 @@ Welcome to the picoX7 wiki!
 
 * **1988**: Discovered John Chowning's paper on FM synthesis in the University library and coded a two operator FM synth for the Acorn Archimedes in ARM assembler. Generated some very nice brass sounds! At the time having a 32-bit CPU, clocked at 8 MHz with 15ish GPRs was truly amazing, but there still did not seem enough computing resource to take the project further. In hindsight could have tried harder.
 
-* **1995**: Attempted to write a simulation of the DX7 in C for Linux. All the source has been lost, but remember that only a few of the standard Yamaha DX7 presets sounded anything like their name, most were unrecognisable. Included an ugly GUI full of sliders allowing control of all parameters. Lack of concrete data on the Yamaha algorithms had lead to too many incorrect guesses around key details of the OPS chip.
+* **1995**: Attempted to write a simulation of the DX7 in C for Linux. All the source has been lost, but remember that only a few of the standard Yamaha DX7 presets sounded anything like their name, most were unrecognisable. Included an ugly GUI full of sliders allowing control of all parameters. Lack of concrete data on the Yamaha algorithms, and no access to a DX7 to try experiments, had lead to too many incorrect guesses around key details of the OPS chip.
 
 * **2020**: Started a new software synth for MacOS and Linux, the JD-1. Had planned a range of different instrument models including a DX7. Project got bogged down progressing too many different sound engines at the same time. But did complete some good research on DX7 firmware details but the DX7 emulation never generated any sound.
 
