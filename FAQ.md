@@ -7,6 +7,6 @@ Sorry, but no. The most enjoyable part of a project is the research, writing, de
 *MIT license permitting
 
 ## Does the project use or depend on code from third party projects?
-For the RPi Pico target, no not directly. All source built into the `picoDX7.uf2` image is either in this repo or from the [Platform](https://github.com/AnotherJohnH/Platform) repo. NOTE: The RPi Pico has a small boot ROM which always runs after a reset.
+For the RPi Pico target, no not directly. All source built into the `picoX7.uf2` image is either in this repo or from the [Platform](https://github.com/AnotherJohnH/Platform) repo. NOTE: The RPi Pico has a small boot ROM which always runs after a reset.
 
 The native test target depends on [SDL2](https://www.libsdl.org).
