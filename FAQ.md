@@ -4,5 +4,5 @@ Yes. DX7 emulation has been achieved to very good levels of quality by several d
 ## Are you seeking help with the development?
 No. For me the most enjoyable part of a project is the research and then writing and debugging the code. However please feel free to fork the project or take parts of the code and do your own thing with it. Unlikely to be interested in taking any code back.
 
-#3 Does the project use or depend on source from other projects?
+## Does the project use or depend on source from other projects?
 Not directly.
