@@ -6,4 +6,4 @@
 
 * **2020**: Started a new software synth for MacOS and Linux, the JD-1. Had planned a range of different instrument models including a DX7. Project got bogged down progressing too many different sound engines at the same time. But did complete some good research on DX7 firmware details but the DX7 emulation never generated any sound.
 
-* **2022**: Stumbled across Ken Sheriff's blog on the DX7. This new source of accurate information inspired a new attempt combined with a desire to switch my MCU module of choice to the RaspberryPi Pico. Hence this project, the **picoX7**.
+* **2022**: Stumbled across Ken Sheriff's blog on the DX7. This new source of accurate information has inspired a new attempt combined with a desire to switch my MCU module of choice to the RaspberryPi Pico. Hence this project, the **picoX7**.
