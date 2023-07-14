@@ -1,0 +1,8 @@
+### 12th July 2023
+A breadboard friendly 5-pin DIN socket, two rows of headers and a slightly nicer rail-2-rail op-amp arrived in the post today. This allowed reworking the whole circuit on a breadboard. Previously the circuit was half on the breadboard, half hanging wires. Should invest in an opto-isolator at some point.
+
+### 13th July 2023
+Audio out was looking much more noisy on the scope after moving everything to the breadboard. Wondered if it was a grounding issue, as when the DAC module is mounted under the Pico, the DAC module will be able to connect to all the GND pins, now it just has a single GND connection. Tried wiring up a couple more GND pins, near the pins used for the I2S interface, and the noise was greatly reduced.
+
+### 14th July 2023
+The sound doesn't seem quite "bright" enough. Starting to suspect the quality of the small speakers included with the DAC module, or maybe the amplifier driving them. Will think about measuring the frequency response with a sine wave sweep. TBH the I2S DAC module, which includes an on-board amplifier and the pair of speakers only cost £14. I should not be expecting studio quality! 
