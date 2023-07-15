@@ -2,7 +2,7 @@
 Yes, DX7 emulation has been achieved to very good levels of quality by several different closed and open source projects. Most notably the [dexed](https://www.kvraudio.com/product/dexed-by-digital-suburban) project. Some of those projects have involved running the emulation on the RaspberryPi Pico and other similar MCUs.
 
 ### Does this project use the Dexed/MSFA engine?
-No, a new DX7 simulation has been written for this project based on information from various online sources. However, in the absence of access to a real DX&, the MSFA (Music Synthesizer For Android) embedded in Dexed has been used as an audio reference.
+No, a new DX7 simulation has been written for this project based on information from various online sources. However, in the absence of access to a real DX7, the MSFA (Music Synthesizer For Android) embedded in Dexed has been used as an audio reference.
 
 ### Does the project use or depend on code from third party projects?
 For the RPi Pico target, no not directly. All source built into the `picoX7.uf2` image is either in this repo or from the [Platform](https://github.com/AnotherJohnH/Platform) repo. NOTE: The RPi Pico has a small boot ROM which always runs after a reset.
