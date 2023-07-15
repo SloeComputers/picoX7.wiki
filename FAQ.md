@@ -11,3 +11,6 @@ The native test target depends on [SDL2](https://www.libsdl.org).
 
 ### Why target the Raspberry Pi Pico when more powerful MCU modules are available?
 When there are more than enough resources available the challenge is gone and the reward on success greatly reduced.
+
+### Can this project be built on Windows?
+Almost certainly. All project software dependencies are available on Windows and the build tool **cmake** supports Windows. However, all development of this project has been via the UNIX command line on MacOS and Linux and the author has no access to a Windows machine to try a build. So there are likely to be some small issues that will need to be solved for a successful Windows build.
