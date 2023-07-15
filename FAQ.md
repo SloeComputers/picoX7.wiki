@@ -15,5 +15,5 @@ When there are more than enough resources available the challenge is gone and th
 ### Can this project be built on Windows?
 Almost certainly. All project software dependencies are available on Windows and the build tool **cmake** supports Windows. However, all development of this project to date has been via the UNIX command line on MacOS and Linux. So there are likely to be some small issues that will need to be solved for a successful Windows build.
 
-### Why doesn't this project use the Raspberry Pi C++ SDK?
+### Why doesn't this project use the Raspberry Pi Pico C++ SDK?
 The author of this project has been maintaining a portable C++ SDK for a range of MCUs and other platforms for many years [Platform](https://github.com/AnotherJohnH/Platform). This has been fun, instructive, rewarding and enabled rapid porting of projects between different target platforms and avoided having to repeatedly learn different build systems and APIs.
