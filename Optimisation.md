@@ -1,5 +1,5 @@
 Ideas for optimisation...
-1. **Use the 2nd core** - Seems obvious and the workload is very parallelizable. However it would not be entirely trivial to combine the "mixes" from each core for final streaming over I2S to the DAC. Could use two DACs, one for each core, and sum the DAC outputs with an op-amp.
+1. **Use the 2nd core** - Seems obvious and the workload is very parallelizable. However it would not be entirely trivial, or costless, to combine the "mixes" from each core for final streaming over I2S to the DAC. Could use two DACs, one for each core, and sum the DAC outputs with an op-amp.
 2. **Profile** - Analysis of the Arm code gcc is generating for the algorithm functions in [OpsAlg.h](https://github.com/AnotherJohnH/picoX7/blob/main/Source/DX7/OpsAlg.h) may reveal some potential optimisations.
 3. **Overclocking** - The easy way out. Be nice to keep this as a last resort, particularly if the resulting workload is unstable or unusable on some Pico's.
 4. **Mono I2S** - Currently sending 16+16 bit stereo samples to the DAC over I2S. A mono sample 16-bit sample stream, if possible, would half the bus bandwidth burden. (but not sure this is a significant burden)
