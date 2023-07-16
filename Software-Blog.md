@@ -1,12 +1,12 @@
 ### 16th July 2023
-The current number of voices is fixed at 4 via NUM_VOICES in [picoX7_rpipico.cpp](https://github.com/AnotherJohnH/picoX7/blob/main/Source/picoX7_rpipico.cpp). This has been kept at a power of 2 to save some time in the voice mixer. i.e. division by a power of two is much cheaper. However the current max CPU usage, 65%, indicates that more voices would be possible. Tried increasing the voice count and also some over clocking to see what might be possible...
+The current number of voices is fixed at 4 via `NUM_VOICES` in [picoX7_rpipico.cpp](https://github.com/AnotherJohnH/picoX7/blob/main/Source/picoX7_rpipico.cpp). This has been kept at a power of 2 to save some time in the voice mixer. i.e. division by a power of two is much cheaper. However the current max CPU usage, 65%, indicates that more voices would be possible. Tried increasing the voice count and also some over clocking to see what might be possible...
 
 |Clock (MHz)|Overclock|Max voices|CPU Usage|Comments|
 |---|---|---|---|---|
 |133.00|0.0%|-|-|Not suitable due to DAC sample rate requirements|
 |137.48|3.3%|6|89%| |
 |157.10|18.1%|7|91%| |
-|191.08|43.7%|8+|85%|Sometimes fails to come out of reset. Not sure if this the RP2040 pushed passed it's limits or a bug in the RP2040 bring up code in Platform|
+|191.08|43.7%|8+|85%|Sometimes fails to come out of reset. Not sure if this the RP2040 pushed passed it's limits or a bug in the RP2040 bring up code in [Platform](https://github.com/AnotherJohnH/Platform/tree/872ac77ebd0e066d738afe027d05b3cb99361ff4/MTL/chip/rp2040)|
 
 NOTES:
 1. Although interesting, this is not a final indicator of what will be achieved as the simulation of each DX7 voice is incomplete and will probably require a few more cycles 
