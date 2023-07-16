@@ -9,10 +9,10 @@ The current number of voices is 4, which has been kept at a nice power of 2 to s
 |191.08|43.7%|8+|85%|Sometimes fails to come out of reset|
 
 NOTES:
-(1) Although interesting, this is not a final indicator of what will be achieved as the simulation of a DX7 voice is incomplete.
-(2) The 2nd core in the RP2040 is still idle
+1. Although interesting, this is not a final indicator of what will be achieved as the simulation of each DX7 voice is incomplete and will probably require a few more cycles 
+2. The 2nd core in the RP2040 is still idle
 
-When the CPU is "saturated", by trying to play too many voices at once, the whole simulation locks up with an unpleasant cacophony from the DAC. But occasionally, even when CPU usage was quite low some glitches were heard. Needs investigating.
+When the CPU is "saturated", by trying to play too many voices at once, the whole simulation locks up with an unpleasant cacophony from the DAC. But occasionally, even when CPU usage was quite low some temporary glitches were heard. Needs investigating.
 
 ### 14th July 2023
 Re-worked the MIDI SysEx implementation in [Source/DX7/Synth.h](https://github.com/AnotherJohnH/picoX7/blob/main/Source/DX7/Synth.h) so that single patch dumps can be received from voice editors like Dexed. In theory a full bank of 32-patches, and individual parameter edits could also be received, but that has not been tested. 
