@@ -4,7 +4,7 @@
 
 * **1995**: Attempted to write a simulation of the DX7 in C for Linux. Have lost the source code, but remember that only a few of the standard Yamaha DX7 presets sounded anything like their name, most were unrecognisable. Included an ugly GUI full of sliders allowing control of all parameters. Lack of concrete data on the Yamaha algorithms, and no access to a DX7 to try experiments, had lead to too many incorrect guesses around key details of the Yamaha OPS chip.
 
-* **2020**: Started a new software synth for MacOS and Linux, the JD-1. Had planned a range of different instrument models including a DX7. Project got bogged down progressing too many different instrument simulations at the same time. But did complete some good research on DX7 firmware details but the DX7 emulation never generated any sound.
+* **2020**: Started a new software synth for MacOS and Linux, the JD-1. Had planned a range of different instrument models including a DX7. Project got bogged down progressing too many different instrument simulations at the same time. Completed some good research on DX7 firmware details (thanks AJXS) but the DX7 simulation never generated any sound.
 
 * **2022**: Stumbled across Ken Sheriff's blog on the DX7. This new source of accurate information has inspired a new attempt combined with a desire to switch my MCU module of choice to the RaspberryPi Pico. Hence this project, the **picoX7**.
 
