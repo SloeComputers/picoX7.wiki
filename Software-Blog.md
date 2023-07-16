@@ -1,3 +1,14 @@
+### 16th July 2023
+The current number of voices is 4, which has been kept at a nice power of 2 to save some time in the voice mixer. However the current max CPU usage (65%) shows more voices would be possible. Tried increasing the voice count and also some over clocking to see what might be possible...
+
+|Clock (MHz)|Max voices|CPU Usage|
+|---|---|---|
+|137.48|6|89%|
+|157.10|7|91%|
+|191.08|8+|85%|
+
+NOTE: Although interesting, this is not a final indicator of what will be achieved as the simulation of a DX7 voice is incomplete.
+
 ### 14th July 2023
 Re-worked the MIDI SysEx implementation in [Source/DX7/Synth.h](https://github.com/AnotherJohnH/picoX7/blob/main/Source/DX7/Synth.h) so that single patch dumps can be received from voice editors like Dexed. In theory a full bank of 32-patches, and individual parameter edits could also be received, but that has not been tested. 
 
