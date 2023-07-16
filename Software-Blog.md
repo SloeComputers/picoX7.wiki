@@ -6,7 +6,7 @@ The current number of voices is fixed at 4 via NUM_VOICES in [picoX7_rpipico.cpp
 |133.00|0.0%|-|-|Not suitable due to DAC sample rate requirements|
 |137.48|3.3%|6|89%| |
 |157.10|18.1%|7|91%| |
-|191.08|43.7%|8+|85%|Sometimes fails to come out of reset|
+|191.08|43.7%|8+|85%|Sometimes fails to come out of reset. Not sure if this the RP2040 pushed passed it's limits or a bug in the RP2040 bring up code in Platform|
 
 NOTES:
 1. Although interesting, this is not a final indicator of what will be achieved as the simulation of each DX7 voice is incomplete and will probably require a few more cycles 
