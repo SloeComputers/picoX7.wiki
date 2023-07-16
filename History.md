@@ -10,4 +10,4 @@
 
 * **June 2023**: Completed support for the RP2040 in Platform. **picoX7** coding underway, mostly new code but some code borrowed from JD-1 and a previous attempt to write a software synth to run on an mbedLPC1768 (old Arm Cortex-M3 module).
 
-* **July 2023**: **picoX7** playable as an instrument and starting to sound similar to the same patch on Dexed.
+* **July 2023**: **picoX7** playable as an instrument and, with the same patch, starting to sound similar to Dexed.
