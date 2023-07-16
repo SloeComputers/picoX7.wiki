@@ -1,11 +1,12 @@
 ### 16th July 2023
-The current number of voices is 4, which has been kept at a nice power of 2 to save some time in the voice mixer. However the current max CPU usage (65%) shows more voices would be possible. Tried increasing the voice count and also some over clocking to see what might be possible...
+The current number of voices is 4, which has been kept at a nice power of 2 to save some time in the voice mixer. However the current max CPU usage (65%) indicates that more voices would be possible. Tried increasing the voice count and also some over clocking to see what might be possible...
 
-|Clock (MHz)|Max voices|CPU Usage|Comments|
-|---|---|---|---|
-|137.48|6|89%| |
-|157.10|7|91%| |
-|191.08|8+|85%|Sometimes failed to come out of reset|
+|Clock (MHz)|Overclock|Max voices|CPU Usage|Comments|
+|---|---|---|---|---|
+|133.00|0.0%|-|-|Not suitable due to DAC sample rate requirements|
+|137.48|3.3%|6|89%| |
+|157.10|18.1%|7|91%| |
+|191.08|43.7%|8+|85%|Sometimes fails to come out of reset|
 
 NOTES:
 (1) Although interesting, this is not a final indicator of what will be achieved as the simulation of a DX7 voice is incomplete.
