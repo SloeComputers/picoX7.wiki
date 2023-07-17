@@ -1,3 +1,6 @@
+### 17th July 2023
+The UARTs for console debug and MIDI are being polled with no use of IRQs and buffers. This is a waste of CPU cycles on TX and potentially lossy on RX. Needs a re-work.
+
 ### 16th July 2023
 The current number of voices is fixed at 4 via `NUM_VOICES` in [picoX7_rpipico.cpp](https://github.com/AnotherJohnH/picoX7/blob/main/Source/picoX7_rpipico.cpp). This has been kept at a power of 2 to save some time in the voice mixer. i.e. division by a power of two is much cheaper. However the current max CPU usage, 65%, indicates that more voices would be possible. Tried increasing the voice count and also some over clocking to see what might be possible...
 
