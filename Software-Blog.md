@@ -1,3 +1,6 @@
+### 22nd July 2023
+Recently been hand translating the DX7 v1.8 firmware ROM disassembly from AJXS to C++. See [DX7_v1_8.h](https://github.com/AnotherJohnH/picoX7/blob/main/Research/DX7_v1_8.h). This is to generate usable code that can drop into picoX7.
+
 ### 17th July 2023
 The UARTs for console debug and MIDI are being polled with no use of IRQs and buffers. This is a waste of CPU cycles on TX and potentially lossy on RX. UART API in Platform has been updated with 512 byte RX and TX buffers streamed via IRQs from the hardware FIFOs. Seems to have solved several glitches and issues. In particular overclocking at 191 MHz now seems reliable. (but will need to monitor)
 
