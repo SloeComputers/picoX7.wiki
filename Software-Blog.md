@@ -1,3 +1,7 @@
+### 29th July 2023
+Hand translation of the DX7 firmware ROM continues. Some updates including a couple of drawio diagrams showing the call trees for interesting areas of the firmware.
+Small diversion to create a quick and dirty MIDI file [player](https://github.com/AnotherJohnH/picoX7/blob/main/Test/PLAYER.py) for driving the device from another computer.
+
 ### 22nd July 2023
 Recently been hand translating the DX7 v1.8 firmware ROM disassembly from AJXS to C++. See [DX7_v1_8.h](https://github.com/AnotherJohnH/picoX7/blob/main/Research/DX7_v1_8.h). This is to generate usable code that can drop into picoX7.
 
