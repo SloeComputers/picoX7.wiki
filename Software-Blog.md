@@ -1,3 +1,6 @@
+### 30th July 2023
+Updated the console baud rate to 115200!
+
 ### 29th July 2023
 Hand translation of the DX7 firmware ROM continues. Some updates including a couple of drawio diagrams showing the call trees for interesting areas of the firmware.
 Small diversion to create a quick and dirty MIDI file [player](https://github.com/AnotherJohnH/picoX7/blob/main/Test/PLAYER.py) for driving the device from another computer.
