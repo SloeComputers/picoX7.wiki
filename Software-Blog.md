@@ -1,5 +1,6 @@
 ### 30th July 2023
 Updated the console baud rate to 115200!
+Turns out 8 voice at 191 MHz was too close to the edge ... dropped back to 6 voices and the glitches and ocassional cacophonic crash  seems to be avoided. Suspect the current software architecture is not resilient enough to cope with peaks in demand, say when several operators switch envelope generator stage at the same time.
 
 ### 29th July 2023
 Hand translation of the DX7 firmware ROM continues. Some updates including a couple of drawio diagrams showing the call trees for interesting areas of the firmware.
