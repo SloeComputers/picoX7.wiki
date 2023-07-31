@@ -5,7 +5,7 @@ In the DX7 the EGS is decoded at address 0x3000.
 |Offset|Size (bytes)|Dimension(s)|AJXS Name|Format|Usage|Description|
 |---|---|---|---|---|---|---|
 |0x00|2|16|P_EGS_VOICE_PITCH|[15:0]| |Pitch for each voice|
-|0x20|2|6|P_EGS_OP_PITCH|[15:2] value [0] fixed not ratio|patch|Operator pitch|
+|0x20|2|6|P_EGS_OP_PITCH|when [0] is 0 [15:2] 4096 * log2(ratio) + 0x232c, when [0] is 1 [15:2] |patch|Operator pitch|
 |0x30|1|6|P_EGS_OP_DETUNE|[3] negative [2:0] value|patch|Operator detune|
 |0x40|1|6 x 4|P_EGS_OP_EG_RATES|[7:0] value|patch|Operator amplitude EG rates|
 |0x60|1|6 x 4|P_EGS_OP_EG_LEVELS|[7:0] value|patch|Operator amplitude EG levels|
