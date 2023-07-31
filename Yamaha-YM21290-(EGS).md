@@ -16,3 +16,7 @@ In the DX7 the EGS is decoded at address 0x3000.
 |0xF2|2|-|P_EGS_PITCH_MOD|[15:0] value| |Master pitch modulation|
 
 **NOTE:** 2 byte registers are big endian
+
+## Information sources
+* The DX7 ROM disassembly by AJXS
+* The DX7 service manual
