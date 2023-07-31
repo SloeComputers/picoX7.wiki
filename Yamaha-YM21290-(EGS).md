@@ -5,7 +5,7 @@ In the DX7 the EGS is decoded at address 0x3000.
 |Offset|Size (bytes)|Dimension(s)|AJXS Name|Format|Usage|Description|
 |---|---|---|---|---|---|---|
 |0x00|2|16|P_EGS_VOICE_PITCH|[15:0]| |Pitch for each voice|
-|0x20|2|6|P_EGS_OP_PITCH|when [0] is 0 [15:2] [0] fixed not ratio|patch|Operator pitch|
+|0x20|2|6|P_EGS_OP_PITCH|[15:2] value [0] fixed not ratio|patch|Operator pitch|
 |0x30|1|6|P_EGS_OP_DETUNE|[3] negative [2:0] value|patch|Operator detune|
 |0x40|1|6 x 4|P_EGS_OP_EG_RATES|[7:0] value|patch|Operator amplitude EG rates|
 |0x60|1|6 x 4|P_EGS_OP_EG_LEVELS|[7:0] value|patch|Operator amplitude EG levels|
@@ -18,8 +18,8 @@ In the DX7 the EGS is decoded at address 0x3000.
 **NOTE:**
 
 1. 2 byte registers are big endian
-2. When P_EGS_OP_PITCH is a ratio (bit 0 is 0) then the value stored is 4096 * log2(ratio) + 0x232c
-3. When P_EGS_OP_PITCH is fixed (bit 0 is 1) then the value stored is TBC
+2. When P_EGS_OP_PITCH is a ratio (bit 0 is 0) then the value encoded is 0x1000 * log2(ratio) + 0x232c
+3. When P_EGS_OP_PITCH is fixed (bit 0 is 1) then the value encoded is TBC
 
 ## Block Diagram
 
