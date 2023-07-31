@@ -15,4 +15,4 @@ In the DX7 the EGS is decoded at address 0x3000.
 |0xF1|1|-|P_EGS_VOICE_EVENTS|[5:2] voice # [1] key on [0] key off|Voice event shift register|
 |0xF2|2|-|P_EGS_PITCH_MOD|[15:0] value|Master pitch modulation|
 
-NOTE: 2 byte registers use big endian representation.
+**NOTE:** 2 byte registers are big endian
