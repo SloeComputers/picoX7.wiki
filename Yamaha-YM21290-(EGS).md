@@ -18,8 +18,8 @@ In the DX7 the EGS is decoded at address 0x3000.
 **NOTE:**
 
 1. 2 byte registers are big endian
-2. When P_EGS_OP_PITCH is a ratio (bit 0 is 0) then the value encoded is `0x1000 * log2(ratio) + 0x232c`
-3. When P_EGS_OP_PITCH is fixed (bit 0 is 1) then the value encoded is `TBC`
+2. When P_EGS_OP_PITCH is a ratio (bit 0 is 0) then the value encoded is `0x1000 * log2(ratio) + 0x232C`
+3. When P_EGS_OP_PITCH is fixed (bit 0 is 1) then the value encoded is `0x1000 * log2(freq) + 0x16AC`
 
 ## Block Diagram
 
