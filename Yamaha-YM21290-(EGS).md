@@ -17,7 +17,7 @@ In the DX7 the EGS is decoded at address 0x3000.
 
 **NOTE:** 2 byte registers are big endian
 
-## Operation
+## Block Diagram
 
 ![Block diagram](https://github.com/AnotherJohnH/picoX7/blob/main/Research/YM21290%20EGS.png)
 
