@@ -27,6 +27,12 @@ The following diagram is based on the diagram in the DX7 service manual, but wit
 
 ![Block diagram](https://github.com/AnotherJohnH/picoX7/blob/main/Research/YM21290%20EGS.png)
 
+This diagram leaves me with some questions...
+
+1. Should addition of P_EGS_PITCH_MOD be gated on the operator ratio/fixed bit too?
+2. Why wasn't P_EGS_OP_DETUNE added by the firmware to the P_EGS_OP_PITCH?
+3. Won't adding P_EG_OP_LEVELS before the envelope generator impact the speed of the envelope?
+
 ## Information sources
 * The DX7 ROM disassembly by AJXS
 * The DX7 service manual
