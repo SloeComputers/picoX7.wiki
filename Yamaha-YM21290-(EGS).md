@@ -5,7 +5,7 @@ In the DX7 the EGS is decoded at address 0x3000.
 |Offset|Size (bytes)|Dimension(s)|AJXS Name|Format|Usage|Description|
 |---|---|---|---|---|---|---|
 |0x00|2|16|P_EGS_VOICE_PITCH|[15:0]| |Pitch for each voice|
-|0x20|2|6|P_EGS_OP_PITCH|[15:2] value [0] fixed not ratio|patch|Operator pitch|
+|0x20|2|6|P_EGS_OP_PITCH|[15:1] value [0] fixed not ratio|patch|Operator pitch Q4.11 mode|
 |0x30|1|6|P_EGS_OP_DETUNE|[3] sign [2:0] magnitude|patch|Operator detune|
 |0x40|1|6 x 4|P_EGS_OP_EG_RATES|[5:0] value|patch|Operator amplitude EG rates|
 |0x60|1|6 x 4|P_EGS_OP_EG_LEVELS|[6:0] attenuation|patch|Operator amplitude EG levels|
@@ -18,8 +18,8 @@ In the DX7 the EGS is decoded at address 0x3000.
 **NOTE:**
 
 1. 2 byte registers are big endian
-2. When P_EGS_OP_PITCH is a ratio (bit 0 is 0) then the value encoded is `0x1000 * log2(ratio) + 0x232C`
-3. When P_EGS_OP_PITCH is fixed (bit 0 is 1) then the value encoded is `0x1000 * log2(freq) + 0x16AC`
+2. When P_EGS_OP_PITCH is a ratio (bit 0 is 0) then the 15-bit pitch encoded is `0x800 * log2(ratio) + (0x232C >> 1)`
+3. When P_EGS_OP_PITCH is fixed (bit 0 is 1) then the 15-bit pitch encoded is `0x800 * log2(freq) + (0x16AC >> 1)`
 
 ## Block Diagram
 
