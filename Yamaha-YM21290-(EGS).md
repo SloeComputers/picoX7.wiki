@@ -30,7 +30,7 @@ The following diagram is based on the diagram in the DX7 service manual, but wit
 This diagram leaves me with some questions...
 
 1. Should addition of P_EGS_PITCH_MOD be gated on the operator ratio/fixed bit too?
-2. Why wasn't P_EGS_OP_DETUNE added by the firmware to the P_EGS_OP_PITCH?
+2. Why have P_EGS_OP_DETUNE when the value could have been added by the firmware to P_EGS_OP_PITCH?
 3. Is P_EGS_OP_PITCH Q4.11 (my guess) or Q4.10 (the AJXS disassembly comments)?
 4. Won't adding P_EG_OP_LEVELS before the envelope generator impact the speed of the envelope?
 
