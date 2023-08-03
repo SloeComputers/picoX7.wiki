@@ -23,7 +23,7 @@ In the DX7 the EGS is decoded at address 0x3000.
 
 ## Block Diagram
 
-The following diagram is based on the diagram in the DX7 service manual, but with a bit more detail based on the DX7 firmware disassembly, some guesses on my part and using the symbol names AJXS used in the disassembly.
+The following diagram is based on the diagram in the DX7 service manual, but with a bit more detail based on the DX7 firmware disassembly, some guesses on my part and using the symbol names AJXS used in his disassembly.
 
 ![Block diagram](https://github.com/AnotherJohnH/picoX7/blob/main/Research/YM21290%20EGS.png)
 
