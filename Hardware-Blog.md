@@ -1,5 +1,5 @@
 ### 4th Aug 2023
-Obtained some PreSonus Eris Series 3.5 active studio monitors (£79) to replace the extremely cheap speakers that came with the DAC module. Wow, jaw dropping, what a massive improvement they make despite their low cost. Was previously thinking of trying a different DAC module with higher S/N but now not so sure that would make any discernible difference. With these monitors the picoX7 really sings!
+Obtained some **PreSonus Eris Series 3.5** active studio monitors (£79) to replace the extremely cheap speakers that came with the DAC module. Wow, jaw dropping, what a massive improvement they make despite their low cost. Was previously thinking of trying a different DAC module with higher S/N but now not so sure that would make any discernible difference. With these monitors the picoX7 really sings!
 
 The old speakers might be useful "cannon fodder" when I make drastic changes to the sound engine.
 
