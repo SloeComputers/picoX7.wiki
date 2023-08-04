@@ -8,12 +8,12 @@ The [log-sine lookup table](https://www.desmos.com/calculator/t9qwsjodel) has th
 
 ## 14-bit exp2 ROM
 
-The [14-bit 2^x lookup table](https://www.desmos.com/calculator/y1bt4kgiaw) has the following contents.
+The [14-bit 2^x lookup table](https://www.desmos.com/calculator/ziq6ubmauh) has the following contents.
 
 ![14-bit 2^x](https://github.com/AnotherJohnH/picoX7/blob/main/docs/ym21280-exp14.png)
 
 ## 22-bit exp2 ROM
 
-The [22-bit 2^x lookup table](https://www.desmos.com/calculator/lcgxzsacvb) has the following contents.
+The [22-bit 2^x lookup table](https://www.desmos.com/calculator/qkyt1vnsbc) has the following contents.
 
 ![14-bit 2^x](https://github.com/AnotherJohnH/picoX7/blob/main/docs/ym21280-exp22.png)
