@@ -1,3 +1,8 @@
+### 4th Aug 2023
+Obtained some PreSonus Eris Series 3.5 active studio monitors to replace the extremely cheap speakers that came with the DAC module. Wow, jaw dropping, what a massive improvement they make. Was previously thinking of trying a different DAC module with higher S/N but now not so sure that would make any discernible difference. With these monitors the picoX7 really sings!
+
+The old speakers might be useful "cannon fodder" when I make drastic changes to the sound engine.
+
 ### 14th July 2023
 The sound doesn't seem quite "bright" enough. Starting to suspect the quality of the small speakers included with the DAC module. Or maybe the amplifier driving them. Will think about measuring the frequency response with a sine wave sweep. TBH the I2S DAC module, which includes both an on-board amplifier and the pair of speakers, only cost £14. I should not be expecting studio quality!
 
