@@ -1,3 +1,6 @@
+### 4th Aug 2023
+Started to rewrite the OPS simulation to work the same way as the real thing with respect to using a log-sine wavetable. Got to an intermediate working state but not ready to push any patches yet.
+
 ### 30th July 2023
 Updated the console baud rate to 115200!
 Turns out 8 voice at 191 MHz was too close to the edge ... dropped back to 6 voices and the glitches and ocassional cacophonic crash  seems to be avoided. Suspect the current software architecture is not resilient enough to cope with peaks in demand, say when several operators switch envelope generator stage at the same time.
