@@ -1,5 +1,5 @@
 ### 21st Aug 2023
-Thought I should do the right thing and replace the op-amp lash up on the MIDI in with an opto-coupler. Had assumed that at a baud rate of 31.25 KHz any part would do and purchased some PC817s as they are widely available and very cheap. I was wrong! Seems that when used with minimal external components (my preference) these are just not fast enough. Subsequently checked the data sheet which reported some surprisingly low bandwidth and corresponding switching times :-(
+Thought I should do the right thing and replace the op-amp lash up implmenting MIDI-in with an opto-coupler. Had assumed that at a baud rate of 31.25 KHz any part would do and purchased some PC817s as they were widely available and very cheap. I was wrong! Seems that when used with minimal external components (my preference) these are just not fast enough. Subsequently checked the data sheet which reported some surprisingly low bandwidth and corresponding switching times :-(
 
 Have now ordered an H11L1M, which is a faster opt-coupler with a schmitt trigger and logic level output. The data sheet reports data rates up to 1 MHz are supported.
 
