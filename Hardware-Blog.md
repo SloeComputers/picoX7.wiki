@@ -1,3 +1,6 @@
+### 28th Aug 2023
+H11L1 opt-coupler works just fine and requires just a 220 Ω resistor and a diode.
+
 ### 21st Aug 2023
 Thought I should do the right thing and replace the op-amp lash up implmenting MIDI-in with an opto-coupler. Had assumed that at a baud rate of 31.25 KHz any part would do and purchased some PC817s as they were widely available and very cheap. I was wrong! Seems that when used with minimal external components (my preference) these are just not fast enough. Subsequently checked the data sheet which reported some surprisingly low bandwidth and corresponding switching times :-(
 
