@@ -1,3 +1,6 @@
+### 30th Aug 2023
+Updated [schematic](https://github.com/AnotherJohnH/picoX7/blob/main/docs/schematic_v0.02.pdf) with some planned extensions. 
+
 ### 28th Aug 2023
 H11L1 opt-coupler works just fine requiring just a 220 Ω resistor and a diode.
 
