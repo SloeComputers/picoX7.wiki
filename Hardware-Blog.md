@@ -1,3 +1,6 @@
+### 3rd Sep 2023
+Implemented the 7-segment LED program number display on the breadboard. Initial plan was to use 2 8-bit D-type registers and piggy back of the 8-bit data bus used for the LCD display. After some thought a 16-bit shift register implementation seemed easier to layout and build and would require the same number of I/O pins on the Pico. The software has also been updated to drive this LED display.
+
 ### 30th Aug 2023
 Updated [schematic](https://github.com/AnotherJohnH/picoX7/blob/main/docs/schematic_v0.02.pdf) with some planned extensions. 
 
