@@ -1,3 +1,6 @@
+### 8th Sep 2023
+Wired a 10k pot to the RP2040's ADC0 input to facilitate future data entry. Unfortunately the DAC uses all the ADC input pins for its I2S and master clock interface. Not a problem in the current breadboard configuration, MCLK was just reassigned to a nearby GPIO pin (GPIO21), but use of ADC0 does block going back to using the DAC in the piggy back configuration.
+
 ### 4th Sep 2023
 Implemented the 16x2 LCD display on the breadboard. The software has also been updated to drive this LCD display.
 
