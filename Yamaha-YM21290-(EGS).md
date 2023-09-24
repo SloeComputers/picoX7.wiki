@@ -33,7 +33,7 @@ This diagram leaves me with some questions...
 2. Why have P_EGS_OP_DETUNE when the value could have been added by the firmware to P_EGS_OP_PITCH?
 3. Is P_EGS_OP_PITCH Q4.11 (my guess) or Q4.10 (the AJXS disassembly comments)?
 4. Won't adding P_EG_OP_LEVELS before the envelope generator impact the speed of the envelope?
-5. The nice and round 375 Hz update rate is based on the 6303 timer OC value set by the firmware. However there will be an interrupt latency (12 cycles?) and the handler executes several instructions before reseting the timer counter (13 cycles?), so the actual update rate is going to be less (372.29 Hz?)
+5. The 6303 timer OC value set by the firmware would hint at 375 Hz firmware update rate. However there will be an interrupt latency (12 cycles?) and the handler executes several instructions before reseting the timer counter (13 cycles?), so the actual update rate is going to be less (372.29 Hz?) see * in the diagram above
 
 ## Information sources
 * The DX7 ROM disassembly by AJXS
