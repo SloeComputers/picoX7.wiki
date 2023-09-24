@@ -1,9 +1,12 @@
+### 24th Sep 2023
+Have decided that proper emulation of the firmware is the best way to be sure that equivalent EGS inputs, keyboard scaling, pitch env, LFO etc. are accurate. Have written an emulation that initialises ok and then talks to the EGS and OPS. (and the 7 seg LEDs and 16x2 LCD) Currently debugging why it keeps calling EGS_RESET_VOICES and then locking up once simulation of the 6303 OCI timer IRQ was added. [DX7 firmware emulation](https://github.com/AnotherJohnH/picoX7/blob/main/Research/DX7_model.png) Would love to open sources this too but unfortunately am not able to as for personal projects my employer places restrictions on the type of software I can open source. May add as MacOS (on arm64) and Linux (on arm64) binaries to the next release e.g. as freeware. Be cool to integrate this to the EGS+OPS simulation for a more authentic DX7 experience!
+
 ### 4th Aug 2023
 Started to rewrite the OPS simulation to work the same way as the real thing with respect to using a log-sine wavetable. Got to an intermediate working state but not ready to push any patches yet.
 
 ### 30th July 2023
 Updated the console baud rate to 115200!
-Turns out 8 voice at 191 MHz was too close to the edge ... dropped back to 6 voices and the glitches and ocassional cacophonic crash  seems to be avoided. Suspect the current software architecture is not resilient enough to cope with peaks in demand, say when several operators switch envelope generator stage at the same time.
+Turns out 8 voice at 191 MHz was too close to the edge ... dropped back to 6 voices and the glitches and ocassional cacophonic crash  seems to be avoided. Suspect the current software architecture is not resilient enough to cope with peaks in demand, say when several operators switch envelope generator phase at the same time.
 
 ### 29th July 2023
 Hand translation of the DX7 firmware ROM continues. Some updates including a couple of drawio diagrams showing the call trees for interesting areas of the firmware.
