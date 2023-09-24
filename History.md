@@ -1,4 +1,4 @@
-* **1983-1984**: Wowed by enthusiastic magazine reviews and cassette tape [Electronic Soundmaker & Computer Music](http://www.muzines.co.uk/mags/es) demos of the recently released Yamaha DX7. But as a kid could only dream of playing with one.
+* **1983-1984**: Wowed by enthusiastic magazine reviews and cassette tape ([Electronic Soundmaker & Computer Music](http://www.muzines.co.uk/mags/es)) demos of the recently released Yamaha DX7. But as a kid could only dream of playing with one.
 
 * **1988**: Discovered John Chowning's paper on FM synthesis in the University library and coded a two operator FM synth for the Acorn Archimedes in ARM assembler. Generated some very nice brass sounds! At the time having a 32-bit CPU, clocked at 8 MHz with 15ish GPRs was truly amazing, but there still did not seem enough computing resource to take the project further. In hindsight could have tried harder.
 
