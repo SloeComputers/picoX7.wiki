@@ -1,3 +1,6 @@
+### 30th Sep 2023
+Thought I'd feedback some minor updates to AJXS DX7 firmware disassembly. Found I'd been using quite an old copy making it very hard to merge any changes back. Oops!
+
 ### 24th Sep 2023
 Have decided that emulation of the firmware is the best way to get the data required to achieve accurate simulation of the equivalent EGS inputs, keyboard scaling, pitch env, LFO etc. Have been developing a framework for modelling old computer systems for many years so creating a new model for the main CPU of the Yamaha DX7 was straightforward. Debugging was made unusually easy thanks to the AJXS disassembly of the firmware!
 
