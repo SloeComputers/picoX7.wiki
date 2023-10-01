@@ -34,6 +34,7 @@ This diagram leaves me with some questions...
 3. Is P_EGS_OP_FREQ Q4.11 (my guess) or Q4.10 (the AJXS disassembly comments)?
 4. Won't adding P_EG_OP_LEVELS before the envelope generator impact the speed of the envelope?
 5. The 6303 timer OC value set by the firmware would hint at 375 Hz firmware update rate. However there will be an interrupt latency (12 cycles?) and the handler executes several instructions before reseting the timer counter (13 cycles?), so the actual update rate is going to be less (372.29 Hz?) see * in the diagram above
+6. The update frequency 4,713,216 Hz was derived from the oft quoted DX7 sample rate of 49096 (e.g. x 16 x 6). Seems very unlikely that the master crystal would have such an odd frequency of 9,426,432 Hz. AJXS has posted a new [technical reference](https://archive.org/details/yamaha-dx-7-technical-analysis). Which states that the master crystal was 4,713,250 Hz. So the DX7 sample rate was probably a fraction higher than 49,096 Hz?
 
 ## Information sources
 * The DX7 ROM disassembly by AJXS
