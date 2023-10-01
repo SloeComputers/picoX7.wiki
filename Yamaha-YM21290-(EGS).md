@@ -4,15 +4,15 @@ In the DX7 the EGS is decoded at address 0x3000.
 
 |Offset|Size (bytes)|Dimension(s)|AJXS Name|Format|Usage|Description|
 |---|---|---|---|---|---|---|
-|0x00|2|16|P_EGS_VOICE_PITCH|[15:0]| |Pitch for each voice|
-|0x20|2|6|P_EGS_OP_PITCH|[15:1] Q4.11 pitch [0] fixed not ratio|patch|Operator pitch and mode|
+|0x00|2|16|P_EGS_VOICE_FREQ|[15:0]| |Pitch for each voice|
+|0x20|2|6|P_EGS_OP_FREQ|[15:1] Q4.11 pitch [0] fixed not ratio|patch|Operator pitch and mode|
 |0x30|1|6|P_EGS_OP_DETUNE|[3] sign [2:0] magnitude|patch|Operator detune|
 |0x40|1|6 x 4|P_EGS_OP_EG_RATES|[5:0] value|patch|Operator amplitude EG rates|
 |0x60|1|6 x 4|P_EGS_OP_EG_LEVELS|[6:0] attenuation|patch|Operator amplitude EG levels|
 |0x80|1|6 x 16|P_EGS_OP_LEVELS| | |Operator levels for each voice|
 |0xE0|1|6|P_EGS_OP_SENS_SCALING|[7:3] amp mod sense [2:0] kbd rate scaling|patch|Operator keyboard rate scaling and amplitude modulation sensitivity|
 |0xF0|1|-|P_EGS_AMP_MOD|[7:0] value||Master amplitude modulation|
-|0xF1|1|-|P_EGS_VOICE_EVENTS|[5:2] voice # [1] key on [0] key off| |Voice event shift register|
+|0xF1|1|-|P_EGS_KEY_EVENT|[5:2] voice # [1] key on [0] key off| |Voice event shift register|
 |0xF2|2|-|P_EGS_PITCH_MOD|[15:0] value| |Master pitch modulation|
 
 **NOTE:**
@@ -31,7 +31,7 @@ This diagram leaves me with some questions...
 
 1. Should addition of P_EGS_PITCH_MOD be gated on the operator ratio/fixed bit too?
 2. Why have P_EGS_OP_DETUNE when the value could have been added by the firmware to P_EGS_OP_PITCH?
-3. Is P_EGS_OP_PITCH Q4.11 (my guess) or Q4.10 (the AJXS disassembly comments)?
+3. Is P_EGS_OP_FREQ Q4.11 (my guess) or Q4.10 (the AJXS disassembly comments)?
 4. Won't adding P_EG_OP_LEVELS before the envelope generator impact the speed of the envelope?
 5. The 6303 timer OC value set by the firmware would hint at 375 Hz firmware update rate. However there will be an interrupt latency (12 cycles?) and the handler executes several instructions before reseting the timer counter (13 cycles?), so the actual update rate is going to be less (372.29 Hz?) see * in the diagram above
 
