@@ -13,7 +13,7 @@ In the DX7 the EGS is decoded at address 0x3000.
 |0xE0|1|6|P_EGS_OP_SENS_SCALING|[7:3] amp mod sense [2:0] kbd rate scaling|patch|Operator keyboard rate scaling and amplitude modulation sensitivity|
 |0xF0|1|-|P_EGS_AMP_MOD|[7:0] value||Master amplitude modulation|
 |0xF1|1|-|P_EGS_KEY_EVENT|[5:2] voice # [1] key on [0] key off| |Voice event shift register|
-|0xF2|2|-|P_EGS_PITCH_MOD|[15:4] value| |Master pitch modulation|
+|0xF2|2|-|P_EGS_PITCH_MOD|[15:4] -2400..2399 cents||Master pitch modulation|
 
 **NOTE:**
 
