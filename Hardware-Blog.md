@@ -1,3 +1,6 @@
+### 5th Jun 2024
+Added experimental and as yet untested support for the Pimoroni VGA Demo Base board. Due to limited I/O flexibility on this board this build currently only supports MIDI-in and audio out. No DAC, debug console, no LCD no LED.
+
 ### 8th Sep 2023
 Wired a 10k pot to the RP2040's ADC0 input to facilitate future data entry. Unfortunately the DAC uses all the ADC input pins for its I2S and master clock interface. Not a problem in the current breadboard configuration, MCLK was just reassigned to a nearby GPIO pin (GPIO21), but use of ADC0 does block going back to using the DAC in the piggy back configuration.
 
