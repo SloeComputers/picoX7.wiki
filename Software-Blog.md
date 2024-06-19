@@ -1,3 +1,6 @@
+### 19th Jun 2024
+MIDI in over USB (device mode) starting to work. Not entirely happy to have cargo culted in the USB descriptors everyone else (including my AKAI MPK mini) seem to have copied out of the appendix in the USB MIDI spec. The conflicting semantics of USB IN/OUT and MIDI IN/OUT has also been somewhat challenging for my small brain. The bugs and opaqueness of Apple MIDI studio also hasn't helped. Shout out to "Aria Maestosa" which unlike Apple Garage Band and Apple MIDI studio does actually drive MIDI out over USB.
+
 ### 30th Sep 2023
 Thought I'd feedback some minor updates to AJXS DX7 firmware disassembly. Found I'd been using quite an old copy making it very hard to merge any changes back. Oops!
 
