@@ -1,3 +1,6 @@
+### 22nd Jun 2024
+Started using a proper DAW, Abelton Live, to help test and debug. First proper DAW I've used. Quite a revelation, unlike the free Apple software everything I need to do seems to be possible and it just works without crashing. Very nice! But will I cough up some hard earned cash at the end of the 30 day free trial? There appears to be a latency of around 90ms between MIDI out from the DAW to audio back in to the DAW. There has to be some latency, but 90ms seems excessive, and audibly unpleasant. Suspect it's my software on the Pico and not the no-name cheap USB audio interface I'm using. But plan to upgrade to a better USB audio interface in the near future.
+
 ### 19th Jun 2024
 MIDI in over USB (device mode) starting to work. Not entirely happy to have cargo culted in the USB descriptors everyone else (including my AKAI MPK mini) seem to have copied out of the appendix in the USB MIDI spec. The conflicting semantics of USB IN/OUT and MIDI IN/OUT has also been somewhat challenging for my small brain. The bugs and opaqueness of Apple MIDI studio also hasn't helped. Shout out to "Aria Maestosa" which unlike Apple Garage Band and Apple MIDI studio does actually drive MIDI out over USB.
 
